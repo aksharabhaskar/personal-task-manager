@@ -1,0 +1,5 @@
+hcloud_token   = "uqILaOhVwu0lKBVhRoGRN6ahjI15BYWNYDVlJTXZrFICJbjfc7BSzAw99Q7Bjre7"
+ssh_public_key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO2yS1fa26At8mHHzcHXHZw3nhbQiVaBPIvLPFVPxrgA aksha@Akshara"
+server_type    = "cx33"
+location       = "nbg1"
+domain         = "taskflow.akshara.dev"
